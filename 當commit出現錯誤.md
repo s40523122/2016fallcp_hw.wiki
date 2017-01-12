@@ -1,0 +1,1 @@
+推送完成後於commit有顯示+1 但卻是紅色x時 進入 plugin/liquid_tags/__pycache__ 將__pycache__資料夾內所有檔案刪除再重新推送
